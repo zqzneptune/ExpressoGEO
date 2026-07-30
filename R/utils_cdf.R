@@ -20,7 +20,7 @@ install_custom_cdf <- function(platform_name, species_code, cdf_version, cdf_gen
   if (!requireNamespace(cdf_pkg_name, quietly = TRUE)) {
     message("Custom CDF package ", cdf_pkg_name, " not found. Attempting installation.")
     fp_pkg <- paste0(cdf_pkg_name, "_", cdf_version, ".tar.gz")
-    url_pkg <- paste0("http://mbni.org/customcdf/",
+    url_pkg <- paste0("http://brainarray.mbni.med.umich.edu/customcdf/",
                       cdf_version, "/", cdf_gene_map, ".download/",
                       basename(fp_pkg))
 

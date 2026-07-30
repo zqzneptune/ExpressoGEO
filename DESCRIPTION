@@ -1,7 +1,7 @@
 Package: ExpressoGEO
 Type: Package
 Title: Process Affymetrix Microarray Data from GEO
-Version: 0.0.0.9000
+Version: 0.0.0.9001
 Authors@R:
     person(given = "Qingzhou",
            family = "Zhang",
@@ -15,7 +15,6 @@ Description: Provides functions to download, process, and annotate Affymetrix
 License: GPL-3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
 LazyData: true
 Imports:
     GEOquery,
@@ -35,3 +34,4 @@ Suggests:
     BiocManager   
 VignetteBuilder: knitr
 Depends: R (>= 4.0) 
+Config/roxygen2/version: 8.0.0
