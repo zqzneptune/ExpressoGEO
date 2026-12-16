@@ -6,7 +6,7 @@ Authors@R:
     person(given = "Qingzhou",
            family = "Zhang",
            role = c("aut", "cre"),
-           email = "zqzneptune@gmail.com")
+           email = "zqzneptune@hotmail.com")
 Description: Provides functions to download, process, and annotate Affymetrix
     microarray data from the Gene Expression Omnibus (GEO). It handles
     downloading raw CEL files, installing custom CDF (Chip Definition File)
