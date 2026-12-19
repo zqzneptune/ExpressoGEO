@@ -251,7 +251,7 @@ process_gse <- function(gse_accession, output_dir = tempdir(),
       install_custom_cdf(gse_platform_type, gse_species_code, cdf_version, cdf_gene_map)
     }, error = function(e) {
       message("Failed to install or verify custom CDF for ", gse_platform_type, " / ", gse_species_code, ": ", e$message)
-      message("This platform might not be supported by the mbni.org custom CDFs or there was an installation issue.")
+      message("This platform might not be supported by the BrainArray custom CDFs or there was an installation issue.")
       message("You may need to install a suitable pd.<platform>.<species>.<map> package manually or use a different annotation method.")
       return(NULL)
     })
